@@ -17,6 +17,11 @@ namespace proskuryakov
     }
   }
 
+  Shape* Diamond::clone() const
+  {
+    return new Diamond(*this);
+  }
+
   double Diamond::getArea() const
   {
     return horizontal_ * vertical_ * half;
