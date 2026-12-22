@@ -11,6 +11,7 @@ namespace proskuryakov
   public:
     Bubble(const point_t& circle_center, double radius, const point_t& center);
 
+    Shape* clone() const override;
     double getArea() const override;
     rectangle_t getFrameRect() const override;
     void move(const point_t& p) override;

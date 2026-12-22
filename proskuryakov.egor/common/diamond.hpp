@@ -11,6 +11,7 @@ namespace proskuryakov
   public:
     Diamond(const point_t& center, double horizontal_diagonal, double vertical_diagonal);
 
+    Shape* clone() const override;
     double getArea() const override;
     rectangle_t getFrameRect() const override;
     void move(const point_t& p) override;

@@ -29,6 +29,11 @@ namespace proskuryakov
     }
   }
 
+  Shape* Bubble::clone() const
+  {
+    return new Bubble(*this);
+  }
+
   double Bubble::getArea() const
   {
     return pi * radius_ * radius_;
